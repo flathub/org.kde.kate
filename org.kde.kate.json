@@ -29,8 +29,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/markdownpart-26.08.3.tar.xz",
-                    "sha256": "b125e191c44d27e08bb19447ed508b78916888510b85f283d97f9477a5f3f1e7",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/markdownpart-26.12.0.tar.xz",
+                    "sha256": "947ff69f990c8e5a8673b857efbb859a9ec5de29824c7b7f40892a849a2744c0",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
@@ -49,8 +49,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/konsole-26.08.3.tar.xz",
-                    "sha256": "3189d1d048300fbe0628eab001b8ea11bfd6fe4fb6c0bbabc7c5aa0461dad430",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/konsole-26.12.0.tar.xz",
+                    "sha256": "91713d56582b28da2545a12498791a40e53ffa1387945e2f23ace7b99ec3e3aa",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
@@ -71,8 +71,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/kate-26.08.3.tar.xz",
-                    "sha256": "e929ad9dd8aeebb9c6269dbde523b80a7aeedb853855eb326e28fc3f9e6d71c2",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/kate-26.12.0.tar.xz",
+                    "sha256": "960f769992343107917b85f73513ac3e1701928014532faa50b6085436ec5e0b",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
